@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Savory Bistro | Fine Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+   <!-- GLOBAL NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        NA-AMANA <span class="logo-sub">Bistro</span><span class="logo-dot">.</span>
+    </div>
+    <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order Online</a>
+        <a href="blog.html">Bistro News</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html">Book a Table</a>
+    </nav>
+    
+    <!-- Smart Cart Icon Feature -->
+    <div class="nav-actions">
+        <a href="order.html" class="cart-icon-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-count">0</span>
+        </a>
+        
+        <!-- Mobile Menu Toggle Button -->
+        <button class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+</header>
+
+   <main style="margin-top: 90px;"> <!-- Prevents content hiding behind sticky navbar -->
+    
+    <!-- ASYMMETRICAL HERO SECTION -->
+    <section class="hero-section">
+        <div class="hero-grid">
+            <div class="hero-text-block">
+                <span class="hero-tagline">Welcome to NA-AMANA</span>
+                <h1 class="hero-title">Where Bold Flavors Meet Modern Elegance</h1>
+                <p class="hero-description">
+                    We break culinary boundaries to serve you masterpiece dishes wrapped in premium comfort. From flame-grilled sensory experiences to handcrafted artisan drinks.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="order.html" class="btn btn-primary">Order Now</a>
+                    <a href="contact.html" class="btn btn-secondary">Reserve Table</a>
+                </div>
+            </div>
+            
+           <div class="hero-image-frame">
+            <div class="orange-accent-box"></div>
+             <img src="assets/hero-bistro.jpg.jpg" alt="NA-AMANA Bistro Premium Interior" class="hero-img">
+            </div>
+           </div>
+    </section>
+
+    <!-- ANTI-GRID BREAKOUT HIGHLIGHTS -->
+    <section class="highlights-section">
+        <div class="section-header">
+            <h2>The Culinary Philosophy</h2>
+        </div>
+        
+        <div class="asymmetric-layout">
+            <div class="highlight-card dynamic-card-1">
+                <div class="card-num">01</div>
+                <h3>Artisan Ingredients</h3>
+                <p>Locally sourced, organic components cultivated with direct respect for local farmers and seasons.</p>
+            </div>
+            
+            <div class="highlight-card dynamic-card-2">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Signature dish prep" class="card-inline-img">
+                <div class="card-num">02</div>
+                <h3>The Open Grill</h3>
+                <p>Watch our expert chefs craft flame-licked delicacies in an open kitchen theater designed around absolute transparent mastery.</p>
+            </div>
+
+            <div class="highlight-card dynamic-card-3">
+                <div class="card-num">03</div>
+                <h3>Curated Atmosphere</h3>
+                <p>An evening tailored carefully with specific moody lighting setups, premium black accents, and energetic jazz tones.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+    <footer>
+        <p>&copy; 2026 NA-AMANA Bistro. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

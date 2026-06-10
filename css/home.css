@@ -1,0 +1,171 @@
+/* ==========================================================================
+   ASYMMETRICAL HERO
+   ========================================================================== */
+.hero-section {
+    padding: 80px 8% 120px 8%;
+    background-color: var(--pure-white);
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-tagline {
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    line-height: 1.1;
+    font-weight: 900;
+    color: var(--deep-black);
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--muted-gray);
+    margin-bottom: 40px;
+    max-width: 550px;
+}
+
+.hero-cta-group {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--deep-black);
+    color: var(--deep-black);
+}
+
+.btn-secondary:hover {
+    background-color: var(--deep-black);
+    color: var(--pure-white);
+}
+
+/* Image Layer Overlap Framework */
+.hero-image-frame {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%; /* Focuses the crop on the lights and center tables */
+    position: relative;
+    z-index: 2;
+    border-radius: 4px;
+}
+
+.orange-accent-box {
+    position: absolute;
+    bottom: -30px;
+    left: -30px;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-orange);
+    z-index: 1;
+    border-radius: 4px;
+}
+
+/* ==========================================================================
+   ASYMMETRICAL HIGHLIGHTS
+   ========================================================================== */
+.highlights-section {
+    padding: 100px 8%;
+    background-color: var(--off-white);
+}
+
+.section-header h2 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.asymmetric-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.highlight-card {
+    background: var(--pure-white);
+    padding: 40px;
+    border-top: 4px solid var(--deep-black);
+    position: relative;
+    transition: var(--transition);
+}
+
+.highlight-card:hover {
+    transform: translateY(-10px);
+    border-top-color: var(--primary-orange);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+}
+
+.card-num {
+    font-size: 3rem;
+    font-family: var(--font-heading);
+    font-weight: 900;
+    color: rgba(0, 0, 0, 0.05);
+    position: absolute;
+    top: 20px;
+    right: 30px;
+}
+
+.highlight-card h3 {
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+/* Breakout Visual adjustments for card 2 */
+.dynamic-card-2 {
+    margin-top: -40px; /* Shifts the card layout up aggressively */
+    background-color: var(--deep-black);
+    color: var(--pure-white);
+    border-top: 4px solid var(--primary-orange);
+}
+
+.dynamic-card-2 .card-num {
+    color: rgba(255, 255, 255, 0.1);
+}
+
+.card-inline-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border-radius: 2px;
+}
+
+/* Responsive fixes */
+@media (max-width: 992px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-title {
+        font-size: 2.8rem;
+    }
+    .asymmetric-layout {
+        grid-template-columns: 1fr;
+    }
+    .dynamic-card-2 {
+        margin-top: 0;
+    }
+}

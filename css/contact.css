@@ -1,0 +1,255 @@
+/* ==========================================================================
+   MAIN SYSTEM LAYOUT
+   ========================================================================== */
+.reservation-dashboard {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 60px;
+    padding: 40px 8% 100px 8%;
+    max-width: 1300px;
+    margin: 0 auto;
+    background-color: var(--pure-white);
+}
+
+.panel-tag {
+    color: var(--primary-orange);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.panel-title {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--deep-black);
+    margin-bottom: 15px;
+}
+
+.panel-desc {
+    color: #666666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   INPUTS & SELECT FIELDS CONTROL
+   ========================================================================== */
+.custom-booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-row-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--deep-black);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 14px 16px;
+    border: 1px solid #dddddd;
+    background-color: var(--off-white);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--deep-black);
+    border-radius: 4px;
+    transition: var(--transition);
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-orange);
+    background-color: var(--pure-white);
+    box-shadow: 0 0 0 3px rgba(224, 86, 36, 0.08);
+}
+
+/* Styled select variant field arrow reset */
+.form-group select {
+    cursor: pointer;
+}
+
+.submit-reservation-btn {
+    background-color: var(--deep-black);
+    color: var(--pure-white);
+    border: none;
+    padding: 16px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition);
+    margin-top: 15px;
+}
+
+.submit-reservation-btn:hover {
+    background-color: var(--primary-orange);
+}
+
+/* ==========================================================================
+   RIGHT CONTENT BLOCK PANELS
+   ========================================================================== */
+.booking-info-panel {
+    background-color: var(--off-white);
+    padding: 50px;
+    border-radius: 4px;
+    align-self: start;
+}
+
+.info-card-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.info-block h3 {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    color: var(--deep-black);
+    margin-bottom: 12px;
+}
+
+.info-block p {
+    color: #444444;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* ==========================================================================
+   INTERACTIVE SUCCESS MODAL ENGINE OVERLAY
+   ========================================================================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+    z-index: 2000;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.success-modal-card {
+    background-color: var(--pure-white);
+    padding: 50px 40px;
+    max-width: 480px;
+    width: 90%;
+    text-align: center;
+    border-radius: 4px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+    transform: translateY(20px);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.modal-overlay.active .success-modal-card {
+    transform: translateY(0);
+}
+
+.success-icon {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(46, 117, 89, 0.1); /* Transparent safe green */
+    color: #2e7559;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px auto;
+}
+
+.success-modal-card h2 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: var(--deep-black);
+    margin-bottom: 15px;
+}
+
+.success-modal-card p {
+    color: #555555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.close-modal-btn {
+    background-color: var(--deep-black);
+    color: var(--pure-white);
+    border: none;
+    padding: 12px 30px;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.close-modal-btn:hover {
+    background-color: var(--primary-orange);
+}
+
+/* ==========================================================================
+   MEDIA SCALING FOR CONTACT PANELS
+   ========================================================================== */
+@media (max-width: 992px) {
+    .reservation-dashboard {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        padding-top: 20px;
+    }
+    
+    .panel-title {
+        font-size: 2.2rem;
+    }
+    
+    .booking-info-panel {
+        padding: 35px 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .form-row-split {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}

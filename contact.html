@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Table | NA-AMANA Bistro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css"> 
+</head>
+<body>
+
+    <!-- GLOBAL NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            NA-AMANA <span class="logo-sub">Bistro</span><span class="logo-dot">.</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Order Online</a>
+            <a href="blog.html">Bistro News</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html" class="active">Book a Table</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="order.html" class="cart-icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-count">0</span>
+            </a>
+            <button class="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- RESERVATION DASHBOARD CONTAINER -->
+    <main style="margin-top: 140px;" class="reservation-dashboard">
+        
+        <!-- LEFT COLUMN: THE BOOKING ENGINE FORM -->
+        <section class="booking-form-panel">
+            <span class="panel-tag">Secure a Table</span>
+            <h1 class="panel-title">Curate Your Dining Experience</h1>
+            <p class="panel-desc">Please complete the details below. For parties larger than 8 guests, please reach out to our concierge line directly.</p>
+            
+            <form id="reservation-form" class="custom-booking-form">
+                <div class="form-row-split">
+                    <div class="form-group">
+                        <label for="guest-name">Full Name</label>
+                        <input type="text" id="guest-name" placeholder="Amade Shaibu" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guest-email">Email Address</label>
+                        <input type="email" id="guest-email" placeholder="amade@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-row-split">
+                    <div class="form-group">
+                        <label for="guest-phone">Phone Number</label>
+                        <input type="tel" id="guest-phone" placeholder="+234..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="party-size">Party Size</label>
+                        <select id="party-size" required>
+                            <option value="" disabled selected>Select headcount</option>
+                            <option value="2">2 Guests (Standard Lounge)</option>
+                            <option value="3">3 Guests (Standard Lounge)</option>
+                            <option value="4">4 Guests (Main Room)</option>
+                            <option value="6">6 Guests (Chef's Booth)</option>
+                            <option value="8">8 Guests (The Atelier Table)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row-split">
+                    <div class="form-group">
+                        <label for="booking-date">Date</label>
+                        <input type="date" id="booking-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-time">Preferred Time</label>
+                        <select id="booking-time" required>
+                            <option value="" disabled selected>Select seating window</option>
+                            <option value="17:00">5:00 PM (Early Seating)</option>
+                            <option value="18:30">6:30 PM (Sunset Lounge)</option>
+                            <option value="20:00">8:00 PM (Prime Dinner)</option>
+                            <option value="21:30">9:30 PM (Late Night Digestif)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="special-requests">Dietary Notes / Special Occasions (Optional)</label>
+                    <textarea id="special-requests" rows="4" placeholder="Allergies, birthdays, or specific seating arrangements..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-reservation-btn">Request Reservation Allocation</button>
+            </form>
+        </section>
+
+        <!-- RIGHT COLUMN: AMBIANCE & INFO BAR -->
+        <section class="booking-info-panel">
+            <div class="info-card-wrapper">
+                <div class="info-block">
+                    <h3>The Location</h3>
+                    <p>14A Adetokunbo Ademola Street,<br>Victoria Island, Lagos Central, Nigeria</p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Hours of Operation</h3>
+                    <p><strong>Tuesday – Thursday:</strong> 5:00 PM – 11:00 PM</p>
+                    <p><strong>Friday – Sunday:</strong> 4:00 PM – Midnight</p>
+                    <p style="color: var(--primary-orange);"><em>Closed on Mondays for Culinary Lab R&D</em></p>
+                </div>
+
+                <div class="info-block">
+                    <h3>Connoisseur Policies</h3>
+                    <p><strong>Dress Code:</strong> Smart Casual / Elegant Attire. Sportswear, open-toed footwear (for gentlemen), and athletic tank tops are strictly prohibited within the main room panels.</p>
+                    <p><strong>Grace Period:</strong> Tables are held for a maximum of 15 minutes past the confirmed timeline window.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SUCCESS MODAL POPUP -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="success-modal-card">
+            <div class="success-icon">&#10003;</div>
+            <h2>Reservation Allocated</h2>
+            <p>Thank you for choosing NA-AMANA. An elegant confirmation summary and digital table pass have been dispatched to your email address.</p>
+            <button class="close-modal-btn" id="close-modal">Return to Dashboard</button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 NA-AMANA Bistro. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/reservation.js"></script>
+</body>
+</html>

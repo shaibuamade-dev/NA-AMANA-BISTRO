@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | NA-AMANA Bistro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            NA-AMANA <span class="logo-sub">Bistro</span><span class="logo-dot">.</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html" class="active">Menu</a>
+            <a href="order.html">Order Online</a>
+            <a href="blog.html">Bistro News</a>
+            <a href="about.html">Our Story</a>
+            <a href="contact.html">Book a Table</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="order.html" class="cart-icon-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span class="cart-count">0</span>
+            </a>
+            <button class="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main style="margin-top: 120px;">
+        <section class="menu-intro">
+            <span class="menu-tagline">Curated Culinary Masterpieces</span>
+            <h1 class="menu-title">The Menu</h1>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Creations</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="mains">Mains</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+            </div>
+        </section>
+
+        <section class="menu-grid-container">
+            <div class="menu-grid">
+                
+                <div class="menu-card" data-category="appetizers">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Flame Grilled Octopus">
+                        <span class="menu-price">&#8358;45,000</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Charred Octopus Shards</h3>
+                        <p>Citrus-infused potato purée, smoked paprika oil, and micro-greens decoration.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card featured-card" data-category="mains">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Signature Ribeye">
+                        <span class="menu-price">&#8358;18,500</span>
+                    </div>
+                    <div class="menu-info">
+                        <span class="card-badge">Chef's Selection</span>
+                        <h3>Dry-Aged Wagyu Ribeye</h3>
+                        <p>45-day custom aged beef steak, bone marrow reduction butter, roasted wild chanterelles.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="appetizers">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=500&q=80" alt="Truffle Gnocchi">
+                       <span class="menu-price">&#8358;18,500</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Truffle Butter Gnocchi</h3>
+                        <p>Hand-rolled potato gnocchi floating smoothly in shaved black truffle cream parmesan essence.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=500&q=80" alt="Deconstructed Chocolate Dome">
+                        <span class="menu-price">&#8358;14,000</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Spiced Chocolate Sphere</h3>
+                        <p>Dark Belgian cacao dome shattered live with boiling hot salted-caramel syrup pour.</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="mains">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=500&q=80" alt="Pan Seared Salmon">
+                        <span class="menu-price">&#8358;48,000</span>
+                    </div>
+                    <div class="menu-info">
+                        <h3>Crispy Skin King Salmon</h3>
+                        <p>Atlantic salmon over saffron-infused risotto cake, asparagus points, and lemon-dill foam.</p>
+                    </div>
+                </div>
+<!-- Item 6: Main -->
+<div class="menu-card" data-category="mains">
+    <div class="menu-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=500&q=80" alt="Suya Glazed Lamb Cutlets">
+        <span class="menu-price">&#8358;38,000</span>
+    </div>
+    <div class="menu-info">
+        <h3>Suya Infused Lamb Rack</h3>
+        <p>Premium lamb cutlets crusted with artisanal local suya spice blend, served over sweet potato mash and grilled asparagus sides.</p>
+    </div>
+</div>
+
+<!-- Item 7: Appetizer -->
+<div class="menu-card" data-category="appetizers">
+    <div class="menu-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=500&q=80" alt="Seafood Dumplings">
+        <span class="menu-price">&#8358;16,500</span>
+    </div>
+    <div class="menu-info">
+        <h3>Pan-Seared Prawn Gyoza</h3>
+        <p>Hand-crafted dumplings stuffed with fresh Lagos prawns, ginger, lemongrass accents, served with an orange-chili dipping glaze.</p>
+    </div>
+</div>
+
+<!-- Item 8: Dessert -->
+<div class="menu-card" data-category="desserts">
+    <div class="menu-img-wrapper">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" alt="Chocolate Fudge Cake">
+        <span class="menu-price">&#8358;15,000</span>
+    </div>
+    <div class="menu-info">
+        <h3>Spiced Dark Chocolate Gateau</h3>
+        <p>Rich, molten-center dark chocolate cake layered subtly with cinnamon spice layers and served with a house-churned vanilla bean scoop.</p>
+    </div>
+</div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 NA-AMANA Bistro. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu-filter.js"></script>
+</body>
+</html>
